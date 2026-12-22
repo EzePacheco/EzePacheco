@@ -1,8 +1,8 @@
 <h1 align="center">Ezequiel Pacheco</h1>
 
 <p align="center">
-  <strong>Full Stack Developer · Backend-Oriented</strong><br>
-  I build and operate web products end to end: backend, data, APIs, interfaces, testing and production workflows.
+  <strong>Full Stack Developer | Backend and integrations</strong><br>
+  I take business problems to software in production.
 </p>
 
 <p align="center">
@@ -27,35 +27,47 @@
 
 ## Selected systems
 
-### El Editor CMS · Production
+### [El Picoteo](https://elpicoteo.com.ar) · Production
 
-Multi-site editorial platform used to manage content, users, media, analytics and publishing for digital news portals.
+Ordering site, admin panel and API for my own food business.
 
-- Built capabilities across the Node.js/PostgreSQL backend, React CMS and Next.js public portals.
-- Implemented JWT authentication, RBAC, tenant isolation, editorial workflows, media management and site configuration.
-- Worked on AWS S3 storage, RSS/WebSub delivery, background processing, SEO and cache revalidation.
+- Built it with TypeScript, React, Fastify and PostgreSQL.
+- If the server does not answer within 3 seconds, the order goes out through WhatsApp.
 
-### Elementos · Private product
+### El Editor · Production
 
-Marketplace for construction materials with buyer, merchant and internal operations workflows.
+CMS behind several news portals, including [El Editor Platense](https://eleditorplatense.com). Team project at DELSUD.
 
-- Designed and implemented a modular Node.js, Express, PostgreSQL and Sequelize backend.
-- Worked across identity, security, catalog, merchants, offers, media, discovery, inventory and reservations.
-- Maintained OpenAPI contracts and verified critical routes, responses and business scenarios.
+- Built the editorial API with role-based permissions and data isolation between portals.
+- Added autosave, revision history and concurrent edit control.
+- Worked on the React panel, the Next.js portals and WebSub delivery.
 
-### [MineCall](https://minecall-859734929961.southamerica-east1.run.app/) · Live demo
+### Elementos · Launching soon
 
-Voxel virtual office with presence, chat and proximity-based audio/video.
+Marketplace for building supply stores, with a panel for each merchant. I am the main backend developer in the DELSUD team.
 
-- Built a large part of the full-stack platform: Go API, PostgreSQL data model, WebSocket real-time flows, LiveKit media, billing and administration.
-- Separated durable HTTP operations from ephemeral presence and movement, using Redis and an outbox for coordination.
+- Built most of the API: accounts, catalog, stock, orders, Mercado Pago payments and claims.
+- Built the background job system. If a worker stops, another one resumes the job.
+- Implemented per-branch permissions and held seller funds while a claim is open.
+- Built the point of sale and stock screens in the React panel.
 
-### [Chichitos Ecommerce](https://github.com/EzePacheco/chichitos-ecommerce) · [Live store](https://chichitos-web.vercel.app/)
+### ARCA invoicing · Launching in mid-January 2027
 
-End-to-end ecommerce for a custom children’s clothing brand.
+Electronic invoicing inside the Trust Fund CRM. I am the only developer.
 
-- Built the storefront, administration, catalog, stock reservations, checkout, payments and deployment.
-- Revalidates prices, stock and shipping on the server and confirms payments through signed, idempotent webhooks.
+- Building the Node.js and PostgreSQL service, the React microfrontend and the CRM integration.
+- If ARCA does not answer, the service looks the invoice up before retrying, to avoid issuing a duplicate.
+
+I also worked on the Go, Redis and LiveKit real-time backend of MineCall, as part of a team.
+
+## How I work with agents
+
+I build with Claude Code and Gemini. I define what gets built, set the controls and check that it works.
+
+- The agent interviews me until the plan is settled. El Picoteo had 16 decisions closed before any code.
+- A hook blocks destructive commands. Another runs the checks at the end of each turn and returns failures to the agent.
+- A model from another provider reviews payments, permissions and data. In El Picoteo it found 11 problems my tests had missed. I fixed eight and documented the other three.
+- I measure the method too. Adding an advisor model cost 36% more across three tasks with the same quality, so I dropped it.
 
 ## Core toolkit
 
@@ -71,12 +83,12 @@ End-to-end ecommerce for a custom children’s clothing brand.
   <img src="https://img.shields.io/badge/AWS%20S3-FF9900?style=flat-square" alt="AWS S3">
 </p>
 
-**Backend:** Express, NestJS, REST, WebSocket, OpenAPI<br>
-**Frontend:** Next.js, React, Astro, Three.js<br>
+**Backend:** Express, Fastify, REST, WebSocket, OpenAPI<br>
+**Frontend:** Next.js, React, Astro<br>
 **Delivery:** E2E testing, Docker, CI, observability, AWS S3
 
 ## Currently
 
 I’m a Full Stack Developer at **DELSUD**, working primarily on backend, data and integrations while contributing across the complete product surface.
 
-Based in Buenos Aires, Argentina. Open to backend-oriented full-stack opportunities.
+Based in Buenos Aires, Argentina.
