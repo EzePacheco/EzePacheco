@@ -69,8 +69,6 @@ I build with Claude Code and Gemini. I define what gets built, set the controls 
 - A model from another provider reviews payments, permissions and data. In El Picoteo it found 11 problems my tests had missed. I fixed eight and documented the other three.
 - I measure the method too. Adding an advisor model cost 36% more across three tasks with the same quality, so I dropped it.
 
-I started from work by [Matt Pocock](https://github.com/mattpocock/skills), [pstack](https://github.com/cursor/plugins/tree/main/pstack), [Gentle-AI](https://github.com/Gentleman-Programming/gentle-ai) and [Andrej Karpathy](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f).
-
 ## Core toolkit
 
 <p>
