@@ -51,10 +51,12 @@ Electronic invoicing inside the Trust Fund CRM. I am the only developer.
 
 ### Elementos · Launching soon
 
-Marketplace for building supply stores. Team project at DELSUD.
+Marketplace for building supply stores, with a panel for each merchant. I am the main backend developer in the DELSUD team.
 
-- Built stock reservations and Mercado Pago checkout with controls against duplicate purchases.
-- Implemented per-branch permissions and CSV imports that resume after an interruption.
+- Built most of the API: accounts, catalog, stock, orders, Mercado Pago payments and claims.
+- Built the background job system. If a worker stops, another one resumes the job.
+- Implemented per-branch permissions and held seller funds while a claim is open.
+- Built the point of sale and stock screens in the React panel.
 
 I also worked on the Go, Redis and LiveKit real-time backend of MineCall, as part of a team.
 
