@@ -42,13 +42,6 @@ CMS behind several news portals, including [El Editor Platense](https://eleditor
 - Added autosave, revision history and concurrent edit control.
 - Worked on the React panel, the Next.js portals and WebSub delivery.
 
-### ARCA invoicing · Launching in mid-January 2027
-
-Electronic invoicing inside the Trust Fund CRM. I am the only developer.
-
-- Building the Node.js and PostgreSQL service, the React microfrontend and the CRM integration.
-- If ARCA does not answer, the service looks the invoice up before retrying, to avoid issuing a duplicate.
-
 ### Elementos · Launching soon
 
 Marketplace for building supply stores, with a panel for each merchant. I am the main backend developer in the DELSUD team.
@@ -57,6 +50,13 @@ Marketplace for building supply stores, with a panel for each merchant. I am the
 - Built the background job system. If a worker stops, another one resumes the job.
 - Implemented per-branch permissions and held seller funds while a claim is open.
 - Built the point of sale and stock screens in the React panel.
+
+### ARCA invoicing · Launching in mid-January 2027
+
+Electronic invoicing inside the Trust Fund CRM. I am the only developer.
+
+- Building the Node.js and PostgreSQL service, the React microfrontend and the CRM integration.
+- If ARCA does not answer, the service looks the invoice up before retrying, to avoid issuing a duplicate.
 
 I also worked on the Go, Redis and LiveKit real-time backend of MineCall, as part of a team.
 
